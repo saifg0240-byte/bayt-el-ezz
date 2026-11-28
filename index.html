@@ -3,70 +3,35 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>بيت العز | شقة للبيع - مدينة المستقبل، الهايكستب</title>
-<meta name="description" content="بيت العز للعقارات - شقة 77 متر، دور رابع، تشطيب ألترا سوبر لوكس، مفروشة، مدينة المستقبل - الهايكستب، خلف مسجد الرخاء وأمام المدارس مباشرة.">
+<title>بيت العز | عقارات للبيع</title>
+<meta name="description" content="بيت العز للعقارات - شقق للبيع في مدينة المستقبل، الهايكستب.">
 <style>
-  :root { --green:#0e3b2e; --green2:#14634a; --gold:#c9a227; --bg:#f7f5f0; --card:#fff; --ink:#1c1c1c; --muted:#6b7280; --line:#e7e2d9; }
+  :root { --green:#0e3b2e; --gold:#c9a227; --bg:#f7f5f0; --card:#fff; --ink:#1c1c1c; --muted:#6b7280; --line:#e7e2d9; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: "Segoe UI", Tahoma, Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.8; }
   a { color: inherit; text-decoration: none; }
-
-  /* Header */
   header { position: sticky; top: 0; z-index: 50; background: rgba(14,59,46,.97); color: #fff; }
   .nav { max-width: 1100px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-  .brand { font-size: 1.5rem; font-weight: 800; letter-spacing: .5px; }
+  .brand { font-size: 1.5rem; font-weight: 800; }
   .brand span { color: var(--gold); }
   .nav a.btn { background: var(--gold); color: #1c1c1c; font-weight: 700; padding: 8px 18px; border-radius: 999px; font-size: .95rem; }
-
-  /* Hero */
-  .hero { position: relative; min-height: 420px; display: flex; align-items: flex-end; background: url("https://cdn.shopify.com/s/files/1/0785/0511/5701/files/IMG-20261118-WA0013.jpg") center/cover no-repeat; }
-  .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.72), rgba(0,0,0,.15)); }
-  .hero-inner { position: relative; z-index: 2; color: #fff; max-width: 1100px; margin: 0 auto; padding: 40px 20px; width: 100%; }
-  .badge { display: inline-block; background: var(--gold); color: #1c1c1c; font-weight: 700; font-size: .85rem; padding: 4px 14px; border-radius: 999px; margin-bottom: 10px; }
-  .hero h1 { font-size: clamp(1.7rem, 4vw, 2.6rem); line-height: 1.4; }
-  .hero p { color: #e5e7eb; font-size: 1.05rem; margin-top: 6px; }
-  .hero-price { font-size: 1.9rem; font-weight: 800; color: var(--gold); margin-top: 12px; }
-
-  main { max-width: 1100px; margin: 0 auto; padding: 28px 20px 48px; }
-
-  /* Quick facts */
-  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin: -52px 0 28px; position: relative; z-index: 3; }
-  .fact { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; text-align: center; box-shadow: 0 6px 20px rgba(0,0,0,.08); }
-  .fact .v { font-size: 1.25rem; font-weight: 800; color: var(--green); }
-  .fact .k { color: var(--muted); font-size: .9rem; }
-
-  section { margin-bottom: 32px; }
-  h2 { color: var(--green); font-size: 1.4rem; margin-bottom: 14px; }
-
-  /* Gallery */
-  .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-  .gallery img { width: 100%; height: 220px; object-fit: cover; border-radius: 14px; display: block; cursor: pointer; transition: transform .2s; }
-  .gallery img:hover { transform: scale(1.02); }
-  .gallery img:first-child { grid-column: span 2; grid-row: span 2; height: 100%; min-height: 452px; }
-  @media (max-width: 640px) { .gallery { grid-template-columns: 1fr 1fr; } .gallery img { height: 150px; } .gallery img:first-child { grid-column: span 2; min-height: 280px; } }
-
-  /* Details + contact side by side */
-  .split { display: grid; grid-template-columns: 1.6fr 1fr; gap: 20px; align-items: start; }
-  @media (max-width: 760px) { .split { grid-template-columns: 1fr; } }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
-  .details li { list-style: none; display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #f0ede6; }
-  .details li:last-child { border-bottom: none; }
-  .details li b { color: var(--green); }
-  .details li span { text-align: left; }
-
-  .contact { background: var(--green); color: #fff; position: sticky; top: 90px; }
-  .contact h2 { color: #fff; }
-  .contact .price { font-size: 1.8rem; font-weight: 800; color: var(--gold); }
-  .contact p { color: #d1d5db; margin: 8px 0 16px; }
-  .contact a.mail { display: block; text-align: center; background: var(--gold); color: #1c1c1c; font-weight: 800; padding: 12px; border-radius: 12px; }
-
+  .hero { background: var(--green); color: #fff; text-align: center; padding: 48px 20px; }
+  .hero h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
+  .hero p { color: #d1d5db; margin-top: 8px; }
+  main { max-width: 1100px; margin: 0 auto; padding: 32px 20px 48px; }
+  h2 { color: var(--green); font-size: 1.4rem; margin-bottom: 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; box-shadow: 0 4px 16px rgba(0,0,0,.06); transition: transform .2s; }
+  .card:hover { transform: translateY(-4px); }
+  .card img { width: 100%; height: 220px; object-fit: cover; display: block; }
+  .card-body { padding: 18px; }
+  .card-body .price { font-size: 1.4rem; font-weight: 800; color: var(--green); }
+  .card-body h3 { font-size: 1.15rem; margin: 6px 0; }
+  .card-body p { color: var(--muted); font-size: .95rem; }
+  .tags { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+  .tag { background: #f0ede6; border-radius: 999px; padding: 2px 12px; font-size: .85rem; }
+  .card-body .more { display: inline-block; background: var(--gold); color: #1c1c1c; font-weight: 700; padding: 8px 20px; border-radius: 999px; margin-top: 6px; }
   footer { text-align: center; color: #9ca3af; padding: 24px; font-size: .9rem; border-top: 1px solid var(--line); }
-
-  /* Lightbox */
-  .lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.9); z-index: 100; align-items: center; justify-content: center; padding: 20px; }
-  .lightbox.open { display: flex; }
-  .lightbox img { max-width: 100%; max-height: 90vh; border-radius: 12px; }
-  .lightbox .close { position: absolute; top: 16px; left: 20px; color: #fff; font-size: 2rem; cursor: pointer; }
 </style>
 </head>
 <body>
@@ -78,77 +43,28 @@
 </header>
 
 <div class="hero">
-  <div class="hero-inner">
-    <span class="badge">شقة للبيع</span>
-    <h1>شقة 77 متر — مدينة المستقبل، الهايكستب</h1>
-    <p>خلف مسجد الرخاء، أمام المدارس مباشرة • تشطيب ألترا سوبر لوكس • مفروشة</p>
-    <div class="hero-price">1,800,000 جنيه</div>
-  </div>
+  <h1>عقارات بيت العز</h1>
+  <p>شقق للبيع بثقة — اختار بيتك اللي يليق بيك</p>
 </div>
 
 <main>
-  <div class="facts">
-    <div class="fact"><div class="v">77 م²</div><div class="k">المساحة</div></div>
-    <div class="fact"><div class="v">الدور الرابع</div><div class="k">الدور</div></div>
-    <div class="fact"><div class="v">ألترا سوبر لوكس</div><div class="k">التشطيب</div></div>
-    <div class="fact"><div class="v">مفروشة</div><div class="k">الفرش</div></div>
-  </div>
-
-  <section>
-    <h2>صور الشقة</h2>
-    <div class="gallery" id="gallery">
-      <img src="https://cdn.shopify.com/s/files/1/0785/0511/5701/files/IMG-20261118-WA0013.jpg" alt="الشقة - صورة 1" loading="lazy">
-      <img src="https://cdn.shopify.com/s/files/1/0785/0511/5701/files/IMG-20261118-WA0014.jpg" alt="الشقة - صورة 2" loading="lazy">
-      <img src="https://cdn.shopify.com/s/files/1/0785/0511/5701/files/IMG-20261118-WA0015.jpg" alt="الشقة - صورة 3" loading="lazy">
-      <img src="https://cdn.shopify.com/s/files/1/0785/0511/5701/files/IMG-20261118-WA0016.jpg" alt="الشقة - صورة 4" loading="lazy">
-      <img src="https://cdn.shopify.com/s/files/1/0785/0511/5701/files/IMG-20261118-WA0017.jpg" alt="الشقة - صورة 5" loading="lazy">
-      <img src="https://cdn.shopify.com/s/files/1/0785/0511/5701/files/IMG-20261118-WA0018.jpg" alt="الشقة - صورة 6" loading="lazy">
-      <img src="https://cdn.shopify.com/s/files/1/0785/0511/5701/files/IMG-20261118-WA0019.jpg" alt="الشقة - صورة 7" loading="lazy">
-      <img src="https://cdn.shopify.com/s/files/1/0785/0511/5701/files/IMG-20261118-WA0020.jpg" alt="الشقة - صورة 8" loading="lazy">
-      <img src="https://cdn.shopify.com/s/files/1/0785/0511/5701/files/IMG-20261118-WA0022.jpg" alt="الشقة - صورة 9" loading="lazy">
-      <img src="https://cdn.shopify.com/s/files/1/0785/0511/5701/files/IMG-20261118-WA0023.jpg" alt="الشقة - صورة 10" loading="lazy">
-      <img src="https://cdn.shopify.com/s/files/1/0785/0511/5701/files/IMG-20261118-WA0024.jpg" alt="الشقة - صورة 11" loading="lazy">
-      <img src="https://cdn.shopify.com/s/files/1/0785/0511/5701/files/IMG-20261118-WA0025.jpg" alt="الشقة - صورة 12" loading="lazy">
-      <img src="https://cdn.shopify.com/s/files/1/0785/0511/5701/files/IMG-20261118-WA0026.jpg" alt="الشقة - صورة 13" loading="lazy">
-    </div>
-  </section>
-
-  <div class="split">
-    <section class="card details">
-      <h2>تفاصيل الشقة</h2>
-      <ul>
-        <li><b>المساحة</b><span>77 متر</span></li>
-        <li><b>الدور</b><span>الرابع</span></li>
-        <li><b>التشطيب</b><span>ألترا سوبر لوكس</span></li>
-        <li><b>الفرش</b><span>مفروشة</span></li>
-        <li><b>الموقع</b><span>مدينة المستقبل — الهايكستب</span></li>
-        <li><b>العنوان</b><span>خلف مسجد الرخاء، أمام المدارس مباشرة</span></li>
-      </ul>
-    </section>
-
-    <section class="card contact">
-      <h2>للتواصل والاستفسار</h2>
-      <div class="price">1,800,000 جنيه</div>
-      <p>عاين الشقة أو اسأل عن أي تفاصيل — ردنا سريع.</p>
-      <a class="mail" href="mailto:saifg0240@gmail.com">راسلنا على البريد</a>
-      <p style="margin:16px 0 0; font-size:.9rem;">saifg0240@gmail.com</p>
-    </section>
+  <h2>العقارات المتاحة</h2>
+  <div class="grid">
+    <article class="card">
+      <a href="shaqa-77-mostakbal.html">
+        <img src="https://cdn.shopify.com/s/files/1/0785/0511/5701/files/IMG-20261118-WA0013.jpg" alt="شقة مدينة المستقبل">
+      </a>
+      <div class="card-body">
+        <div class="price">1,800,000 جنيه</div>
+        <h3>شقة 77 متر — مدينة المستقبل، الهايكستب</h3>
+        <p>خلف مسجد الرخاء، أمام المدارس مباشرة</p>
+        <div class="tags"><span class="tag">دور رابع</span><span class="tag">ألترا سوبر لوكس</span><span class="tag">مفروشة</span></div>
+        <a class="more" href="shaqa-77-mostakbal.html">شوف التفاصيل ←</a>
+      </div>
+    </article>
   </div>
 </main>
 
-<footer>© بيت العز للعقارات</footer>
-
-<div class="lightbox" id="lightbox">
-  <span class="close" id="lbClose">×</span>
-  <img id="lbImg" src="" alt="صورة الشقة">
-</div>
-<script>
-  var lb = document.getElementById('lightbox'), img = document.getElementById('lbImg');
-  document.querySelectorAll('#gallery img').forEach(function (el) {
-    el.addEventListener('click', function () { img.src = el.src; lb.classList.add('open'); });
-  });
-  document.getElementById('lbClose').addEventListener('click', function () { lb.classList.remove('open'); });
-  lb.addEventListener('click', function (e) { if (e.target === lb) lb.classList.remove('open'); });
-</script>
+<footer>© بيت العز للعقارات — للتواصل: saifg0240@gmail.com</footer>
 </body>
 </html>
